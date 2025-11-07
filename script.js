@@ -1,1 +1,2 @@
-console.log("ola mundo");
+console.log("Ola mundo");
+alert("Meu site");
